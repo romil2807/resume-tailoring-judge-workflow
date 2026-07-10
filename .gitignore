@@ -1,0 +1,28 @@
+# Private candidate context
+context/career-context.md
+context/prior-resume-wording-reference.md
+context/*.private.md
+
+# Real job descriptions
+jobs/*.md
+!jobs/example-job-description.md
+
+# Generated output
+outputs/
+work/
+*.pdf
+*.png
+*.log
+*.aux
+*.out
+*.synctex.gz
+
+# Prior resumes and extracted text
+resume_sources/
+prior_resumes/
+*.docx
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
